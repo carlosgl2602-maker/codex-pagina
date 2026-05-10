@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reddit Video Pipeline</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --ink: #132238;
+      --muted: #5b6b80;
+      --accent: #0f766e;
+      --accent-2: #1d4ed8;
+      --line: #d9e2ec;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(15, 118, 110, 0.12), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(29, 78, 216, 0.10), transparent 32%),
+        linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 56px 20px 72px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 20px 48px rgba(19, 34, 56, 0.08);
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.82rem;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2.2rem, 5vw, 3.7rem);
+      line-height: 1.08;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 28px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+
+    .button.primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .button.secondary {
+      background: #fff;
+      color: var(--accent-2);
+      border-color: var(--line);
+    }
+
+    .meta {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .meta strong {
+      color: var(--ink);
+    }
+
+    a.inline {
+      color: var(--accent-2);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <p class="eyebrow">Official Website</p>
+      <h1>Reddit Video Pipeline</h1>
+      <p>
+        This website is the public contact and policy page for Reddit Video Pipeline and its connected
+        social media automation workflows.
+      </p>
+      <p>
+        For support, account questions, or Meta-related requests, contact
+        <a class="inline" href="mailto:carlosrgl2602@gmail.com">carlosrgl2602@gmail.com</a>.
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="/codex-pagina/privacy.html">Privacy Policy</a>
+        <a class="button secondary" href="/codex-pagina/data-deletion.html">Data Deletion</a>
+      </div>
+
+      <div class="meta">
+        <p><strong>Business contact email:</strong> carlosrgl2602@gmail.com</p>
+        <p><strong>Website URL:</strong> https://carlosgl2602-maker.github.io/codex-pagina/</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
